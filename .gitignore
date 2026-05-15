@@ -399,3 +399,8 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+
+# Environment variables (API Keys — do not commit)
+.env
+.env.local
+.env.*.local
